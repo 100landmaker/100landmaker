@@ -26,7 +26,7 @@
   <text x="88" y="138" fill="#3fb950" font-family="Consolas, Menlo, monospace" font-size="22">$</text>
   <text x="116" y="138" fill="#e6edf3" font-family="Consolas, Menlo, monospace" font-size="28" font-weight="bold">whoami</text>
   <text x="88" y="186" fill="url(#accent)" font-family="Consolas, Menlo, monospace" font-size="40" font-weight="bold">100landmaker</text>
-  <text x="420" y="184" fill="#adbac7" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="20">Computer Science · Mini Program Developer · RAG Explorer</text>
-  <text x="88" y="232" fill="#8b949e" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="19">Build things that solve real problems — one commit at a time.</text>
+  <text x="410" y="184" fill="#adbac7" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="21">Logistics Major · Big Data &amp; AI Agent Enthusiast</text>
+  <text x="88" y="232" fill="#8b949e" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="19">Turning logistics problems into data &amp; agent solutions.</text>
   <rect x="88" y="250" width="34" height="3" fill="url(#accent)"/>
 </svg>
