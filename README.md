@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi, I'm 100landmaker 👋</h1>
 <p align="center">
-  计算机专业学生 · 微信小程序开发者 · RAG 应用实践者
+  物流专业 · 大数据方向探索者 · AI Agent 开发爱好者
 </p>
 
 <p align="center">
@@ -17,28 +17,36 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 **计算机专业**，关注 Web 前端 / 小程序与 AI 应用落地方向
-- 🛠️ 在做的事：把课堂之外的真实需求做成能跑、能用的软件
-- 🤖 感兴趣：微信小程序生态、检索增强生成（RAG）、大模型 API 集成、实用工具开发
+- 🎓 **物流专业**出身，正在向 **大数据技术 + AI Agent 应用开发** 方向拓展
+- 🧭 想做的事：把物流 / 仓储 / 供应链场景里的真实问题，用数据分析和智能体工具来解决
+- 🛠️ 动手能力：独立做过微信小程序完整项目（前端交互 + 本地数据层 + 业务规则），并已实践过项目内的 **RAG 智能问答**（Agent 的入门形态）
+- 🌱 正在探索：数据分析与处理、大模型工具调用 / 工作流编排 / Agent 开发入门
 - 📫 联系我：**kzhou5635@gmail.com**
 
 ---
 
 ## 🧰 Tech Stack
 
-**Languages & Tools**
+**用过的工具（项目实战）**
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,html,css,git,github,vscode&perline=6" alt="Skill Icons" />
 </p>
-
-**Focus Areas**
 
 <p>
   <img src="https://img.shields.io/badge/WeChat%20Mini%20Program-07C160?style=flat-square&logo=wechat&logoColor=white" alt="WeChat Mini Program" />
   <img src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-a371f7?style=flat-square" alt="RAG" />
   <img src="https://img.shields.io/badge/LLM-OpenAI%20Compatible%20API-412991?style=flat-square" alt="LLM API" />
+</p>
+
+**正在探索的方向（Exploring）**
+
+<p>
+  <img src="https://img.shields.io/badge/Exploring-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Exploring Python" />
+  <img src="https://img.shields.io/badge/Exploring-SQL%20%26%20Data%20Analysis-1682C0?style=flat-square&logo=databricks&logoColor=white" alt="Exploring Data" />
+  <img src="https://img.shields.io/badge/Exploring-Big%20Data-FE9900?style=flat-square&logo=apachespark&logoColor=black" alt="Exploring Big Data" />
+  <img src="https://img.shields.io/badge/Exploring-AI%20Agent%20Development-a371f7?style=flat-square" alt="Exploring AI Agents" />
 </p>
 
 ---
