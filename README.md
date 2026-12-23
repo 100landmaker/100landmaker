@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/100landmaker?tab=repositories"><img src="https://img.shields.io/badge/-Projects-0d1117?style=flat-square&logo=github&logoColor=white" alt="Projects" /></a>
-  <a href="mailto:kzhou5635@qq.com"><img src="https://img.shields.io/badge/-Email-0d1117?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:kzhou5635@gmail.com"><img src="https://img.shields.io/badge/-Email-0d1117?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/100landmaker"><img src="https://komarev.com/ghpvc/?username=100landmaker&style=flat-square&color=58a6ff&label=Profile+Views" alt="Profile Views" /></a>
 </p>
 
@@ -20,7 +20,7 @@
 - 🎓 **计算机专业**，关注 Web 前端 / 小程序与 AI 应用落地方向
 - 🛠️ 在做的事：把课堂之外的真实需求做成能跑、能用的软件
 - 🤖 感兴趣：微信小程序生态、检索增强生成（RAG）、大模型 API 集成、实用工具开发
-- 📫 联系我：**kzhou5635@qq.com**
+- 📫 联系我：**kzhou5635@gmail.com**
 
 ---
 
